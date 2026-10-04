@@ -1,0 +1,1 @@
+https://github.com/nashwan201528-max/markdownlint-mobile.wiki.git
